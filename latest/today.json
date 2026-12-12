@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-12",
+ "updated": "2026-12-12T10:07:03",
+ "species": [
+  {
+   "name": "Carolina Wren",
+   "sci": "Thryothorus ludovicianus",
+   "count": 8,
+   "first": "07:47",
+   "times": [
+    "07:47",
+    "07:48",
+    "08:02",
+    "08:04",
+    "08:31",
+    "08:32"
+   ],
+   "best": [
+    [
+     7,
+     9
+    ],
+    [
+     13,
+     14
+    ]
+   ],
+   "slug": "carolina-wren",
+   "art": "birds/carolina-wren.webp"
+  },
+  {
+   "name": "Tufted Titmouse",
+   "sci": "Baeolophus bicolor",
+   "count": 5,
+   "first": "07:58",
+   "times": [
+    "07:58",
+    "07:59",
+    "08:00",
+    "08:02",
+    "08:14"
+   ],
+   "best": [
+    [
+     8,
+     9
+    ],
+    [
+     11,
+     13
+    ]
+   ],
+   "slug": "tufted-titmouse",
+   "art": "birds/tufted-titmouse.webp"
+  },
+  {
+   "name": "Dunlin",
+   "sci": "Calidris alpina",
+   "count": 5,
+   "first": "07:13",
+   "times": [
+    "07:13",
+    "07:42",
+    "07:52",
+    "07:54",
+    "08:30"
+   ],
+   "best": [
+    [
+     7,
+     10
+    ],
+    [
+     14,
+     15
+    ]
+   ],
+   "slug": "dunlin"
+  },
+  {
+   "name": "Pileated Woodpecker",
+   "sci": "Dryocopus pileatus",
+   "count": 2,
+   "first": "10:01",
+   "times": [
+    "10:01",
+    "10:04"
+   ],
+   "best": [
+    [
+     10,
+     11
+    ]
+   ],
+   "slug": "pileated-woodpecker"
+  },
+  {
+   "name": "American Crow",
+   "sci": "Corvus brachyrhynchos",
+   "count": 2,
+   "first": "10:04",
+   "times": [
+    "10:04"
+   ],
+   "best": [
+    [
+     7,
+     9
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "slug": "american-crow",
+   "art": "birds/american-crow.webp"
+  },
+  {
+   "name": "Downy Woodpecker",
+   "sci": "Dryobates pubescens",
+   "count": 1,
+   "first": "09:57",
+   "times": [
+    "09:57"
+   ],
+   "best": [
+    [
+     0,
+     1
+    ],
+    [
+     14,
+     15
+    ]
+   ],
+   "slug": "downy-woodpecker",
+   "art": "birds/downy-woodpecker.webp"
+  },
+  {
+   "name": "Common Raven",
+   "sci": "Corvus corax",
+   "count": 1,
+   "first": "09:52",
+   "times": [
+    "09:52"
+   ],
+   "best": [
+    [
+     14,
+     17
+    ]
+   ],
+   "slug": "common-raven",
+   "art": "birds/common-raven.webp"
+  },
+  {
+   "name": "Cedar Waxwing",
+   "sci": "Bombycilla cedrorum",
+   "count": 1,
+   "first": "07:28",
+   "times": [
+    "07:28"
+   ],
+   "best": [
+    [
+     7,
+     8
+    ]
+   ],
+   "slug": "cedar-waxwing"
+  },
+  {
+   "name": "Carolina Chickadee",
+   "sci": "Poecile carolinensis",
+   "count": 1,
+   "first": "10:06",
+   "times": [
+    "10:06"
+   ],
+   "best": [
+    [
+     11,
+     12
+    ],
+    [
+     14,
+     15
+    ]
+   ],
+   "slug": "carolina-chickadee",
+   "art": "birds/carolina-chickadee.webp"
+  },
+  {
+   "name": "Blue Jay",
+   "sci": "Cyanocitta cristata",
+   "count": 1,
+   "first": "08:33",
+   "times": [
+    "08:33"
+   ],
+   "best": [
+    [
+     8,
+     9
+    ]
+   ],
+   "slug": "blue-jay",
+   "art": "birds/blue-jay.webp"
+  }
+ ],
+ "hourly": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  11,
+  9,
+  2,
+  5,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ]
+}

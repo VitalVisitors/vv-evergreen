@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-12",
+ "clip_sec": 3.0,
+ "style": 6,
+ "order": [
+  "Cedar Waxwing",
+  "Carolina Wren",
+  "Tufted Titmouse",
+  "Blue Jay",
+  "Tufted Titmouse",
+  "Dunlin",
+  "Carolina Wren"
+ ],
+ "clips": [
+  "2026/12/bombycilla_cedrorum_85p_20261212T072839Z.m4a",
+  "2026/12/thryothorus_ludovicianus_96p_20261212T074844Z.m4a",
+  "2026/12/baeolophus_bicolor_93p_20261212T075836Z.m4a",
+  "2026/12/cyanocitta_cristata_87p_20261212T083354Z.m4a",
+  "2026/12/baeolophus_bicolor_88p_20261212T081405Z.m4a",
+  "2026/12/calidris_alpina_89p_20261212T083029Z.m4a",
+  "2026/12/thryothorus_ludovicianus_95p_20261212T083145Z.m4a"
+ ]
+}
