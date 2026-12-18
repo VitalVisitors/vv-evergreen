@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-13",
+ "clip_sec": 3.0,
+ "style": 6,
+ "order": [
+  "Tufted Titmouse",
+  "Downy Woodpecker",
+  "Winter Wren",
+  "American Crow",
+  "Eastern Bluebird",
+  "White-throated Sparrow",
+  "Brown-headed Nuthatch"
+ ],
+ "clips": [
+  "2026/12/baeolophus_bicolor_99p_20261213T080854Z.m4a",
+  "2026/12/dryobates_pubescens_97p_20261213T084935Z.m4a",
+  "2026/12/troglodytes_hiemalis_73p_20261213T085525Z.m4a",
+  "2026/12/corvus_brachyrhynchos_74p_20261213T073109Z.m4a",
+  "2026/12/sialia_sialis_90p_20261213T085605Z.m4a",
+  "2026/12/zonotrichia_albicollis_91p_20261213T090144Z.m4a",
+  "2026/12/sitta_pusilla_76p_20261213T090342Z.m4a"
+ ]
+}
